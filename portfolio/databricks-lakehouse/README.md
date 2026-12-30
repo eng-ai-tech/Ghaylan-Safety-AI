@@ -12,6 +12,6 @@ Run `demo.sql` in a new Databricks SQL session supporting the functions used in 
 
 Expected sample results based on the statements and the nine input events (not a measured runtime benchmark): daily revenue USD 200, 150 and 300; total USD 650; 5 completed orders; average USD 130.
 
-**Status:** existing SQL example reviewed; no live Databricks run was performed during this import.
+**Status:** synthetic fixture totals verified through an independent Python reference calculation. No live Databricks execution was performed. See the [validation report](../VALIDATION.md).
 
 Presentation: [ENG AI TECH portfolio](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site/#work).
