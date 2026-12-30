@@ -18,4 +18,4 @@ Create a Python environment and install `requirements.txt`. Supply authorized fi
 ## Evaluation and limitations
 The original code reports accuracy, precision, recall and F1; no dataset or saved metrics were available for this import, so no numerical results are claimed. The split is random and the label threshold is computed before splitting. For a rigorous prospective study, use a chronological or grouped split and fit thresholds on the training data only. A trusted, locally trained model is required before inference. Model weights and raw data are intentionally excluded.
 
-**Status:** available source snapshot; Python syntax checked, training and end-to-end deployment have not been rerun.
+**Status:** source snapshot; training, saved model artifacts and inference successfully smoke-tested using 128 synthetic rows. The original dataset, real-data metrics, original HTML template and end-to-end Flask execution remain unverified. See the [validation report](../VALIDATION.md) and [reproducible test](../tests/verify_portfolio.py).
