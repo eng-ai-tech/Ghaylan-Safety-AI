@@ -2,7 +2,9 @@
 
 **Ghailan Al-Hamzi** · AI student & developer · Computer vision and applied ML
 
-[Professional portfolio](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site) · [GitHub profile](https://github.com/eng-ai-tech)
+[Professional portfolio](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site) · [GitHub profile](https://github.com/eng-ai-tech) · [Professional profile (PDF)](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site/Ghailan_Al-Hamzi_Professional_Profile.pdf)
+
+Open to internships, junior AI/ML engineering opportunities and research collaborations, especially in Saudi Arabia and the wider Gulf.
 
 ## Industrial Safety Guardian
 
