@@ -6,6 +6,8 @@
 
 Open to internships, junior AI/ML engineering opportunities and research collaborations, especially in Saudi Arabia and the wider Gulf.
 
+**Professional contact:** [eng7ai@gmail.com](mailto:eng7ai@gmail.com)
+
 ## Industrial Safety Guardian
 
 A proposed computer-vision workflow for detecting visible personal protective equipment, restricted-zone events and supporting human review of workplace safety. The design targets YOLO-based detection and evidence-based reporting.
