@@ -1,28 +1,37 @@
 # Ghaylan Vision AI | ENG AI TECH
 
-**Ghailan Al-Hamzi** · AI student & developer · Computer vision and applied ML
+**Ghailan Al-Hamzi** — AI student & developer specializing in learning and applying computer vision, machine learning and data engineering.
 
-[Professional portfolio](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site) · [GitHub profile](https://github.com/eng-ai-tech) · [Professional profile (PDF)](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site/Ghailan_Al-Hamzi_Professional_Profile.pdf)
+[Professional website](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site) · [Professional profile (PDF)](https://eng-ai-tech-portfolio.coatedplover513.chatgpt.site/Ghailan_Al-Hamzi_Professional_Profile.pdf) · [GitHub](https://github.com/eng-ai-tech) · [Email](mailto:eng7ai@gmail.com)
 
-Open to internships, junior AI/ML engineering opportunities and research collaborations, especially in Saudi Arabia and the wider Gulf.
+**Open to:** internships, junior AI/ML engineering roles and research collaboration, especially in Saudi Arabia and the wider Gulf.
 
-**Professional contact:** [eng7ai@gmail.com](mailto:eng7ai@gmail.com)
+## Featured project evidence
 
-## Industrial Safety Guardian
+| Project | Published work | Verified scope |
+|---|---|---|
+| [YouTube Trend Classifier](portfolio/youtube-trend-classifier/) | Python ML pipeline, Flask API source | Synthetic training, artifacts, inference |
+| [Databricks Lakehouse Demo](portfolio/databricks-lakehouse/) | SQL example and academic presentation | Synthetic input and KPI totals independently checked |
+| [Orange Data Mining](portfolio/orange-data-mining/) | Sanitized workflow template | XML graph integrity checked |
 
-A proposed computer-vision workflow for detecting visible personal protective equipment, restricted-zone events and supporting human review of workplace safety. The design targets YOLO-based detection and evidence-based reporting.
+**[View the validation report](portfolio/VALIDATION.md)** · **[Reproduce the checks](portfolio/tests/verify_portfolio.py)** · **[View all projects](portfolio/README.md)**
 
-**Status:** design documented; application source, trained weights and measured evaluation are not yet present in this repository. This is not an operational safety product.
+The checks above were run successfully, but are not real-data accuracy or production benchmarks. See each project's documentation for setup and remaining limitations.
 
-## Project portfolio
+## Research concepts — in development
 
-Selected academic project files and documentation are organized separately under [portfolio/](portfolio/). Each project explains what is available and what still needs validation. No private datasets, unverified performance claims or model weights are included.
+- **Ghaylan Vision AI:** proposed YOLO-based workplace PPE monitoring, restricted-zone event review and industrial reporting. Source, trained weights and field evaluation are not yet available in this repository.
+- **[SolarMind AI](portfolio/solarmind/):** proposed photovoltaic inspection, estimated energy loss and maintenance prioritization. Design only.
 
-- [YouTube Trend Classifier](portfolio/youtube-trend-classifier/) — Python source snapshot and training pipeline.
-- [Orange Data Mining](portfolio/orange-data-mining/) — workflow template.
-- [Databricks Lakehouse Demo](portfolio/databricks-lakehouse/) — SQL demonstration with synthetic orders.
-- [SolarMind AI](portfolio/solarmind/) — proposed research and development concept.
+## Technical focus
+
+Python · scikit-learn · pandas · SQL · Flask · Jupyter · Orange · computer vision and YOLO studies
+
+## Contact
+
+**Ghailan Al-Hamzi | ENG AI TECH**  
+[eng7ai@gmail.com](mailto:eng7ai@gmail.com)
 
 ## العربية
 
-غيلان الحمزي — طالب ذكاء اصطناعي، مهتم بالرؤية الحاسوبية وتعلم الآلة. يعرض هذا المستودع وصف مشروع السلامة الصناعية، وملفات المشاريع الجامعية المتوفرة حاليًا في مجلد مستقل. لا يتضمن ادعاءات تدريب أو نتائج غير موثقة.
+طالب ذكاء اصطناعي مهتم بالرؤية الحاسوبية وتعلم الآلة وهندسة البيانات. أشارك الملفات والتجارب القابلة للتحقق، وأميزها عن المشاريع التي لا تزال قيد التصميم. أبحث عن فرص تدريب وعمل مبتدئ وتعاون بحثي في السعودية والخليج.
